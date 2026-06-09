@@ -620,6 +620,7 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
         "sections.cta-banner",
         "utilities.ck-editor-text",
         "utilities.tip-tap-rich-text",
+        "sections.card-grid",
       ]
     > &
       Schema.Attribute.SetPluginOptions<{

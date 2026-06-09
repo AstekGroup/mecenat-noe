@@ -15,7 +15,7 @@ export function getDefaultMetadata(siteUrl: string, t: TranslateFn) {
     applicationName: t("applicationName"),
 
     icons: {
-      icon: "favicon.ico",
+      icon: "favicon.png",
     },
 
     metadataBase: new URL(siteUrl),

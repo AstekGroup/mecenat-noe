@@ -15,6 +15,7 @@ import TabsSection from "@/app/[locale]/dev/showcase/components/sections/TabsSec
 import TextareaSection from "@/app/[locale]/dev/showcase/components/sections/TextareaSection"
 import TooltipSection from "@/app/[locale]/dev/showcase/components/sections/TooltipSection"
 import MockedStrapiAnimatedLogoRow from "@/app/[locale]/dev/showcase/components/strapiComponents/MockedStrapiAnimatedLogoRow"
+import MockedStrapiCardGrid from "@/app/[locale]/dev/showcase/components/strapiComponents/MockedStrapiCardGrid"
 import MockedStrapiCarousel from "@/app/[locale]/dev/showcase/components/strapiComponents/MockedStrapiCarousel"
 import MockedStrapiCTABanner from "@/app/[locale]/dev/showcase/components/strapiComponents/MockedStrapiCTABanner"
 import MockedStrapiFaq from "@/app/[locale]/dev/showcase/components/strapiComponents/MockedStrapiFaq"
@@ -205,6 +206,13 @@ export const showcaseItems = [
     kind: "component",
     component: MockedStrapiImageWithCTAButton,
     description: "An image block paired with a call-to-action",
+  },
+  {
+    id: "card-grid",
+    label: "Card Grid",
+    kind: "component",
+    component: MockedStrapiCardGrid,
+    description: "A grid of cards with an icon and a content",
   },
 ] as const
 

@@ -3,6 +3,7 @@ import type { UID } from "@repo/strapi-types"
 import StrapiContactForm from "@/components/page-builder/components/forms/StrapiContactForm"
 import StrapiNewsletterForm from "@/components/page-builder/components/forms/StrapiNewsletterForm"
 import StrapiAnimatedLogoRow from "@/components/page-builder/components/sections/StrapiAnimatedLogoRow"
+import { StrapiCardGrid } from "@/components/page-builder/components/sections/StrapiCardGrid"
 import StrapiCarousel from "@/components/page-builder/components/sections/StrapiCarousel"
 import StrapiCTABanner from "@/components/page-builder/components/sections/StrapiCTABanner"
 import StrapiFaq from "@/components/page-builder/components/sections/StrapiFaq"
@@ -40,6 +41,7 @@ export const PageContentComponents: Partial<
   "sections.statistics": StrapiStatistics,
   "sections.features-list": StrapiFeaturesList,
   "sections.cta-banner": StrapiCTABanner,
+  "sections.card-grid": StrapiCardGrid,
 
   // Forms
   "forms.contact-form": StrapiContactForm,

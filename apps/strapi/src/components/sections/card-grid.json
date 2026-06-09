@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_sections_card_grids",
+  "info": {
+    "displayName": "CardGrid",
+    "icon": "dashboard"
+  },
+  "options": {},
+  "attributes": {
+    "cards": {
+      "type": "component",
+      "component": "shared.card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

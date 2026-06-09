@@ -30,7 +30,10 @@ const linkPopulate = {
       fields: ["fullPath"] as ["fullPath"],
     },
     decorations: {
-      populate: { leftIcon: basicImagePopulate, rightIcon: basicImagePopulate },
+      populate: {
+        leftImage: basicImagePopulate,
+        rightImage: basicImagePopulate,
+      },
     },
   },
 }

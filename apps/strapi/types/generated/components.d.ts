@@ -68,6 +68,17 @@ export interface SectionsAnimatedLogoRow extends Struct.ComponentSchema {
   };
 }
 
+export interface SectionsCardGrid extends Struct.ComponentSchema {
+  collectionName: "components_sections_card_grids";
+  info: {
+    displayName: "CardGrid";
+    icon: "dashboard";
+  };
+  attributes: {
+    cards: Schema.Attribute.Component<"shared.card", true>;
+  };
+}
+
 export interface SectionsCarousel extends Struct.ComponentSchema {
   collectionName: "components_sections_carousels";
   info: {
@@ -313,6 +324,24 @@ export interface SeoUtilitiesSocialIcons extends Struct.ComponentSchema {
   };
 }
 
+export interface SharedCard extends Struct.ComponentSchema {
+  collectionName: "components_shared_cards";
+  info: {
+    displayName: "Card";
+  };
+  attributes: {
+    content: Schema.Attribute.RichText &
+      Schema.Attribute.CustomField<
+        "plugin::ckeditor5.CKEditor",
+        {
+          preset: "defaultCkEditor";
+        }
+      >;
+    icon: Schema.Attribute.String &
+      Schema.Attribute.CustomField<"plugin::lucide-icon-picker.lucide-icon">;
+  };
+}
+
 export interface SharedFigure extends Struct.ComponentSchema {
   collectionName: "components_shared_figures";
   info: {
@@ -537,6 +566,7 @@ declare module "@strapi/strapi" {
       "forms.newsletter-form": FormsNewsletterForm;
       "layout.navbar-item": LayoutNavbarItem;
       "sections.animated-logo-row": SectionsAnimatedLogoRow;
+      "sections.card-grid": SectionsCardGrid;
       "sections.carousel": SectionsCarousel;
       "sections.cta-banner": SectionsCtaBanner;
       "sections.faq": SectionsFaq;
@@ -549,6 +579,7 @@ declare module "@strapi/strapi" {
       "seo-utilities.seo-og": SeoUtilitiesSeoOg;
       "seo-utilities.seo-twitter": SeoUtilitiesSeoTwitter;
       "seo-utilities.social-icons": SeoUtilitiesSocialIcons;
+      "shared.card": SharedCard;
       "shared.figure": SharedFigure;
       "shared.image-with-config": SharedImageWithConfig;
       "shared.image-with-title-and-description": SharedImageWithTitleAndDescription;
