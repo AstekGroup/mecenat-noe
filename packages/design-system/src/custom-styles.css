@@ -95,21 +95,21 @@ h6 {
 .typo-p-medium,
 .tip-tap-editor-wrapper p,
 .tip-tap-editor-wrapper .typo-p-medium {
-  @apply mb-0.5 text-sm;
+  @apply mb-0.5 text-xl;
 }
 
 .ck-editor-rich-text-page .typo-p-large,
 .ck-editor__main .ck-content .typo-p-large,
 .typo-p-large,
 .tip-tap-editor-wrapper .typo-p-large {
-  @apply mb-0.5 text-lg;
+  @apply mb-0.5 text-2xl;
 }
 
 .ck-editor-rich-text-page .typo-p-small,
 .ck-editor__main .ck-content .typo-p-small,
 .typo-p-small,
 .tip-tap-editor-wrapper .typo-p-small {
-  @apply mb-0.5 text-xs;
+  @apply mb-0.5 text-base;
 }
 
 /* We needed to rewrite default Strapi ck editor styling, that's why we used important */

@@ -1,4 +1,5 @@
 import type { Data } from "@repo/strapi-types"
+import { DynamicIcon } from "lucide-react/dynamic"
 import type React from "react"
 
 import AppLink from "@/components/elementary/AppLink"
@@ -20,6 +21,10 @@ const getStrapiLinkHref = (
       return component.href
     case "page":
       return component.page?.fullPath ?? "#"
+    case "anchor":
+      return component.page?.fullPath
+        ? `${component.page?.fullPath}#${component.anchor}`
+        : `#${component.anchor}`
 
     default:
       return
@@ -45,7 +50,8 @@ export function StrapiLink({
     size = "default",
     leftIcon,
     rightIcon,
-    hasIcons = false,
+    leftImage,
+    rightImage,
     disableAnimations = false,
   } = decorations ?? {}
 
@@ -63,21 +69,29 @@ export function StrapiLink({
       className={className}
       onClick={onClick}
       startAdornment={
-        hasIcons && leftIcon ? (
+        leftImage ? (
           <StrapiBasicImage
-            component={leftIcon}
+            component={leftImage}
             fill
             className="size-full object-contain"
+          />
+        ) : leftIcon ? (
+          <DynamicIcon
+            name={leftIcon as any}
+            className="size-full"
+            size="1em"
           />
         ) : undefined
       }
       endAdornment={
-        hasIcons && rightIcon ? (
+        rightImage ? (
           <StrapiBasicImage
-            component={rightIcon}
+            component={rightImage}
             fill
             className="size-full object-contain"
           />
+        ) : rightIcon ? (
+          <DynamicIcon name={rightIcon as any} className="size-full" />
         ) : undefined
       }
       variant={variant}

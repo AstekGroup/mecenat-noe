@@ -9,7 +9,11 @@
       "type": "enumeration",
       "required": true,
       "default": "page",
-      "enum": ["external", "page"]
+      "enum": [
+        "external",
+        "page",
+        "anchor"
+      ]
     },
     "label": {
       "type": "string",
@@ -40,11 +44,24 @@
       "target": "api::page.page",
       "conditions": {
         "visible": {
+          "!=": [
+            {
+              "var": "type"
+            },
+            "external"
+          ]
+        }
+      }
+    },
+    "anchor": {
+      "type": "string",
+      "conditions": {
+        "visible": {
           "==": [
             {
               "var": "type"
             },
-            "page"
+            "anchor"
           ]
         }
       }

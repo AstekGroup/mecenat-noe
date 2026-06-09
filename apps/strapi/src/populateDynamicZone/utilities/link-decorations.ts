@@ -4,7 +4,7 @@ import basicImagePopulate from "./basic-image"
 
 export default {
   populate: {
-    leftIcon: basicImagePopulate,
-    rightIcon: basicImagePopulate,
+    leftImage: basicImagePopulate,
+    rightImage: basicImagePopulate,
   },
 } satisfies Modules.Documents.Params.Populate.NestedParams<"utilities.link-decorations">

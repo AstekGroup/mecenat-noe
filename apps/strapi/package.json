@@ -42,6 +42,7 @@
     "@notum-cz/strapi-plugin-tiptap-editor": "1.2.3",
     "@repo/design-system": "workspace:*",
     "@repo/shared-data": "workspace:*",
+    "@samuel-erb/strapi-plugin-lucide-icon-picker": "^1.1.0",
     "@strapi/database": "5.46.0",
     "@strapi/design-system": "2.2.0",
     "@strapi/plugin-sentry": "5.46.0",

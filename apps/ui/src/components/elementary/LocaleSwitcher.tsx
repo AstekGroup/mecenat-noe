@@ -18,6 +18,7 @@ import { routing, usePathname, useRouter } from "@/lib/navigation"
 const localeTranslation = {
   cs: "Czech",
   en: "English",
+  fr: "French",
 }
 
 function LocaleSwitcher({ locale }: { locale: Locale }) {

@@ -11,7 +11,7 @@ import InternalJobs from "./extensions/InternalJobs"
 
 export default {
   config: {
-    locales: ["en", "cs"],
+    locales: ["en", "cs", "fr"],
     translations: {
       cs,
     },

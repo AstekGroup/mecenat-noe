@@ -33,35 +33,67 @@
         "icon-lg"
       ]
     },
-    "hasIcons": {
-      "type": "boolean",
-      "required": true,
-      "default": false
+    "iconType": {
+      "type": "enumeration",
+      "default": "none",
+      "enum": [
+        "none",
+        "lucide",
+        "image"
+      ]
     },
     "leftIcon": {
+      "type": "customField",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "iconType"
+            },
+            "lucide"
+          ]
+        }
+      },
+      "customField": "plugin::lucide-icon-picker.lucide-icon"
+    },
+    "rightIcon": {
+      "type": "customField",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "iconType"
+            },
+            "lucide"
+          ]
+        }
+      },
+      "customField": "plugin::lucide-icon-picker.lucide-icon"
+    },
+    "leftImage": {
       "type": "component",
       "conditions": {
         "visible": {
           "==": [
             {
-              "var": "hasIcons"
+              "var": "iconType"
             },
-            true
+            "image"
           ]
         }
       },
       "component": "utilities.basic-image",
       "repeatable": false
     },
-    "rightIcon": {
+    "rightImage": {
       "type": "component",
       "conditions": {
         "visible": {
           "==": [
             {
-              "var": "hasIcons"
+              "var": "iconType"
             },
-            true
+            "image"
           ]
         }
       },
